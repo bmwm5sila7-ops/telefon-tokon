@@ -1,0 +1,6 @@
+{
+  "name": "PHONE MARKET",
+  "description": "Zamonaviy smartfonlar internet-do‘koni — Apple iPhone, Samsung Galaxy, Xiaomi, Redmi, POCO, Honor va Google Pixel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
